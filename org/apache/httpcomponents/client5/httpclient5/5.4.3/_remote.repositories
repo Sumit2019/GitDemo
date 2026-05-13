@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Thu Apr 09 16:40:24 IST 2026
+httpclient5-5.4.3-sources.jar>central=
+httpclient5-5.4.3.jar>central=
+httpclient5-5.4.3.pom>central=

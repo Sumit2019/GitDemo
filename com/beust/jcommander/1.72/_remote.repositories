@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Thu Apr 09 16:21:09 IST 2026
+jcommander-1.72-sources.jar>central=
+jcommander-1.72.jar>central=
+jcommander-1.72.pom>central=
